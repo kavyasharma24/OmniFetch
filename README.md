@@ -16,6 +16,12 @@ An AI-powered **Multi-Agent Research Assistant** that automates the complete res
 
 ---
 
+## 🚀 Live Demo
+
+🔗 https://omnifetchgit-buhnappppuimugsk2twmmawl.streamlit.app/
+
+---
+
 ## 🏗️ Architecture
 
 ```
